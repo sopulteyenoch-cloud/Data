@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enoch Data Hub - Cheap Data, Airtime & WAEC</title>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<style>
+body{font-family:Arial;background:#f4f6f8;margin:0}
+header{background:#0a7a42;color:#fff;padding:20px;text-align:center}
+.container{max-width:600px;margin:auto;padding:15px}
+.card{background:#fff;border-radius:12px;padding:15px;margin-bottom:15px;box-shadow:0 2px 8px #0001}
+h2{color:#0a7a42;border-bottom:2px solid #0a7a42;padding-bottom:5px}
+.item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee}
+button{background:#0a7a42;color:#fff;border:none;padding:8px 14px;border-radius:8px;font-weight:bold;cursor:pointer}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+label{font-weight:bold;font-size:14px}
+.wa{position:fixed;bottom:15px;right:15px;background:#25D366;color:#fff;padding:12px 16px;border-radius:30px;text-decoration:none;font-weight:bold}
+</style>
+</head>
+<body>
+<header><h1>Enoch Data Hub</h1><p>Cheap Data • Airtime • WAEC Checkers • Fast Delivery</p><p>WhatsApp: 0559716934</p></header>
+<div class="container">
+<div class="card">
+<label>Phone Number To Receive Data / Airtime</label>
+<input id="phone" placeholder="e.g. 0551234567" maxlength="10">
+</div>
+
+<div class="card"><h2>MTN - Non Expiry</h2>
+<div class="item"><span>1GB - GHC 5.00</span><button onclick="buy('MTN 1GB',500)">Buy</button></div>
+<div class="item"><span>2GB - GHC 10.00</span><button onclick="buy('MTN 2GB',1000)">Buy</button></div>
+<div class="item"><span>5GB - GHC 26.00</span><button onclick="buy('MTN 5GB',2600)">Buy</button></div>
+<div class="item"><span>10GB - GHC 47.00</span><button onclick="buy('MTN 10GB',4700)">Buy</button></div>
+<div class="item"><span>15GB - GHC 68.00</span><button onclick="buy('MTN 15GB',6800)">Buy</button></div>
+<div class="item"><span>20GB - GHC 88.00</span><button onclick="buy('MTN 20GB',8800)">Buy</button></div>
+<div class="item"><span>30GB - GHC 130.00</span><button onclick="buy('MTN 30GB',13000)">Buy</button></div>
+<div class="item"><span>50GB - GHC 200.00</span><button onclick="buy('MTN 50GB',20000)">Buy</button></div>
+</div>
+
+<div class="card"><h2>TELECEL</h2>
+<div class="item"><span>2GB - GHC 10.00</span><button onclick="buy('TELECEL 2GB',1000)">Buy</button></div>
+<div class="item"><span>5GB - GHC 25.00</span><button onclick="buy('TELECEL 5GB',2500)">Buy</button></div>
+<div class="item"><span>10GB - GHC 45.00</span><button onclick="buy('TELECEL 10GB',4500)">Buy</button></div>
+<div class="item"><span>15GB - GHC 63.00</span><button onclick="buy('TELECEL 15GB',6300)">Buy</button></div>
+<div class="item"><span>20GB - GHC 83.00</span><button onclick="buy('TELECEL 20GB',8300)">Buy</button></div>
+<div class="item"><span>50GB - GHC 185.00</span><button onclick="buy('TELECEL 50GB',18500)">Buy</button></div>
+</div>
+
+<div class="card"><h2>AIRTELTIGO</h2>
+<div class="item"><span>1GB - GHC 5.00</span><button onclick="buy('AIRTELTIGO 1GB',500)">Buy</button></div>
+<div class="item"><span>2.5GB - GHC 10.00</span><button onclick="buy('AIRTELTIGO 2.5GB',1000)">Buy</button></div>
+<div class="item"><span>5GB - GHC 25.00</span><button onclick="buy('AIRTELTIGO 5GB',2500)">Buy</button></div>
+<div class="item"><span>10GB - GHC 43.00</span><button onclick="buy('AIRTELTIGO 10GB',4300)">Buy</button></div>
+<div class="item"><span>20GB - GHC 78.00</span><button onclick="buy('AIRTELTIGO 20GB',7800)">Buy</button></div>
+</div>
+
+<div class="card"><h2>WAEC CHECKER - Instant PIN</h2>
+<div class="item"><span>BECE Checker - GHC 22.00</span><button onclick="buy('BECE CHECKER',2200)">Buy</button></div>
+<div class="item"><span>WASSCE Checker - GHC 28.00</span><button onclick="buy('WASSCE CHECKER',2800)">Buy</button></div>
+<div class="item"><span>Nov/Dec Checker - GHC 28.00</span><button onclick="buy('NovDec CHECKER',2800)">Buy</button></div>
+<p style="font-size:13px;color:#555">For WAEC, enter your own phone number above. We will WhatsApp you the Serial + PIN after payment.</p>
+</div>
+
+<div class="card"><h2>AIRTIME - All Networks</h2>
+<div class="item"><span>GHC 10 Airtime - GHC 10.50</span><button onclick="buy('AIRTIME 10',1050)">Buy</button></div>
+<div class="item"><span>GHC 20 Airtime - GHC 21.00</span><button onclick="buy('AIRTIME 20',2100)">Buy</button></div>
+<div class="item"><span>GHC 50 Airtime - GHC 52.00</span><button onclick="buy('AIRTIME 50',5200)">Buy</button></div>
+<div class="item"><span>GHC 100 Airtime - GHC 102.00</span><button onclick="buy('AIRTIME 100',10200)">Buy</button></div>
+</div>
+<p style="text-align:center;font-size:13px">© Enoch Data Hub - Delivery in 2-5 mins • 7am - 11pm</p>
+</div>
+<a class="wa" href="https://wa.me/233559716934">Chat on WhatsApp</a>
+<script>
+const PAYSTACK_PUBLIC_KEY = "PASTE_YOUR_PAYSTACK_PUBLIC_KEY_HERE";
+const OWNER_EMAIL = "sopulteyenoch@gmail.com";
+const OWNER_WHATSAPP = "233559716934";
+function buy(product, amountPesewas){
+  let phone = document.getElementById('phone').value.trim();
+  if(phone.length < 10){ alert('Please enter the 10-digit phone number to receive the data first'); return; }
+  if(PAYSTACK_PUBLIC_KEY === "PASTE_YOUR_PAYSTACK_PUBLIC_KEY_HERE"){ alert('Enoch: Paste your Paystack PUBLIC key first'); return; }
+  let handler = PaystackPop.setup({
+    key: PAYSTACK_PUBLIC_KEY, email: OWNER_EMAIL, amount: amountPesewas * 100, currency: "GHS",
+    ref: "ENOCKDATA-"+Date.now(),
+    metadata: { custom_fields: [{display_name:"Product", variable_name:"product", value:product},{display_name:"Customer Phone", variable_name:"phone", value:phone}]},
+    channels: ['mobile_money','card'],
+    callback: function(res){
+      alert('Payment Successful! '+product+' for '+phone+'. We will deliver in 2-5 mins. Ref: '+res.reference);
+      let msg = encodeURIComponent("NEW ORDER - Enoch Data Hub\nProduct: "+product+"\nCustomer Phone: "+phone+"\nRef: "+res.reference);
+      window.open("https://wa.me/"+OWNER_WHATSAPP+"?text="+msg, "_blank");
+    },
+    onClose: function(){ alert('Payment cancelled'); }
+  });
+  handler.openIframe();
+}
+</script>
+</body>
+</html>
