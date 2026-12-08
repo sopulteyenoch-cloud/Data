@@ -77,7 +77,7 @@ const OWNER_WHATSAPP = "233559716934";
 function buy(product, amountPesewas){
   let phone = document.getElementById('phone').value.trim();
   if(phone.length < 10){ alert('Please enter the 10-digit phone number to receive the data first'); return; }
-  if(PAYSTACK_PUBLIC_KEY === "PASTE_YOUR_PAYSTACK_PUBLIC_KEY_HERE"){ alert('Enoch: Paste your Paystack PUBLIC key first'); return; }
+  if(PAYSTACK_PUBLIC_KEY === "pk_live_6b2578e434373f752e063f2a7abb7ec8bf9053b9"){ alert('Enoch: Paste your Paystack PUBLIC key first'); return; }
   let handler = PaystackPop.setup({
     key: PAYSTACK_PUBLIC_KEY, email: OWNER_EMAIL, amount: amountPesewas * 100, currency: "GHS",
     ref: "ENOCKDATA-"+Date.now(),
